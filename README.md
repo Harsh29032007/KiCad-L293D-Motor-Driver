@@ -81,7 +81,7 @@ KiCad-L293D-Motor-Driver/
 ├── Project/         KiCad project, schematic and PCB
 ├── Manufacturing/   Gerbers and drill files (zip)
 ├── Documentation/   Schematic PDF and BOM
-├── Images/          Schematic, 3D renders, Gerber check
+├── Images/          Schematic, 3D renders
 ├── README.md
 └── LICENSE
 ```
